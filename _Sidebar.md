@@ -1,3 +1,5 @@
+[screenshots](screenshots.md)
+
 [timeline](timeline.md)
 
-[integrate](integrate.md)
+[integration with WMs and panels](integration.md)
