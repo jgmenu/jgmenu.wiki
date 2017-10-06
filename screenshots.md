@@ -11,6 +11,7 @@ Screenshots
 | Icon theme | Numix-Circle                |
 | OS         | BunsenLabs Linux            |
 
+---
 
 [![foo](http://i.imgur.com/SjlU8S6t.png)](http://i.imgur.com/SjlU8S6.png)  
 
@@ -21,6 +22,8 @@ Screenshots
 | OS         | BunsenLabs Linux   |
 
 
+---
+
 [![foo](http://i.imgur.com/QvBqI2Lt.png)](http://i.imgur.com/QvBqI2L.png)  
 
 | Panel      | tint2      |
@@ -28,3 +31,5 @@ Screenshots
 | WM         | openbox    |
 | Icon theme | Papirus    |
 | OS         | Arch Linux |
+
+---
