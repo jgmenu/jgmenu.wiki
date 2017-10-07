@@ -1,4 +1,4 @@
-[screenshots](./screenshots.md)
+[[screenshots|./screenshots.md]]
 
 [timeline](./timeline.md)
 
