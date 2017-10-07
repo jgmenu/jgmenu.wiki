@@ -6,4 +6,4 @@
 
   * Man-pages
 
-      - [[JGMENU(1)|jgmenu.1.html]]
+      - [[JGMENU(1)|https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu-config.1.md]]
