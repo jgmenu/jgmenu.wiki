@@ -1,0 +1,103 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Style-Type" content="text/css" />
+  <meta name="generator" content="pandoc" />
+  <title></title>
+  <style type="text/css">code{white-space: pre;}</style>
+  <link rel="stylesheet" href="jg.css" type="text/css" />
+</head>
+<body>
+<p>% JGMENU-CONFIG(1)<br />% Johan Malm<br />% 26 September, 2017</p>
+<h1>NAME</h1>
+<p>jgmenu-config - gets and sets jgmenu options</p>
+<h1>SYNOPSIS</h1>
+<p>jgmenu<em>run config --get &lt;<em>key</em>&gt;<br />jgmenu</em>run config --set &lt;<em>key</em>&gt; \&lt;<em>value</em>&gt;</p>
+<h1>DESCRIPTION</h1>
+<p>Config options can be queried and set using this command.</p>
+<h1>OPTIONS</h1>
+<p>--get &lt;<em>key</em>&gt;<br />: returns the value of specified key</p>
+<p>--set &lt;<em>key</em>&gt; &lt;<em>value</em>&gt;<br />: sets/adds config option &lt;<em>key</em>&gt;</p>
+<h1>CONFIGURATION FILE</h1>
+<p>The jgmenu configuration file contains a number of variables that<br />affect its behavior. It is stored at</p>
+<pre><code>$HOME/.config/jgmenu/jgmenurc  </code></pre>
+<p>Global config variables are set in the following order (i.e. bottom<br />of list has higher precedence):</p>
+<ul>
+<li>built-in defaults (config.c)<br /></li>
+<li>tint2rc config file (can be specified by <code>TINT2_CONFIG</code><br />    environment variable<br /></li>
+<li>jgmenurc config file (can be specified by --config-file=)<br /></li>
+<li>command line arguments</li>
+</ul>
+<h2>Syntax</h2>
+<p>Lines beginning with # are ignored.</p>
+<p>All other lines are recognised as setting variables in the format<br /><em>key</em> = <em>value</em></p>
+<p>White spaces are mostly ignored.</p>
+<h3>Values</h3>
+<p>Unless otherwise specified, values as treated as simple strings.</p>
+<p>Here follow some specific types:</p>
+<p>boolean<br />    When a variable takes a boolean value, only 0 and 1 are accepted.<br />    0 means false; 1 means true.</p>
+<p>integer<br />    When a variable takes an integer value, only numerical values are<br />    accepted. The only valid characters are digits (0-9) and<br />    minus-sign.</p>
+<p>    All integer variables relating to geometry and position are<br />    interpreted as pixel values unless otherwise specified.</p>
+<p>color<br />    When a variable takes a color value, only the syntax described<br />    below is recognised:</p>
+<p>    #rrggbb aaa</p>
+<p>    where rr, gg and bb represent hexadecimal values (00-ff) for<br />    the colours red, green and blue respectively; and aaa stands for<br />    the alpha channel value expressed as a percentage (0-100).<br />    (i.e. 100 means no transparency and 0 means fully transparent.)</p>
+<p>    For example #ff0000 100 represents red with no transparency,<br />    whereas #000088 50 means dark blue with 50% transparency.</p>
+<p>pathname<br />    When a variable takes a pathname value, it is evaluated as a<br />    string. If the first character is tilde (~), it will be<br />    replaced by the the environment variable $HOME just as a shell<br />    would expand it.</p>
+<h2>Variables</h2>
+<p>stay_alive = <strong>boolean</strong> (default 1)</p>
+<p>    If set to 1, the menu will &quot;hide&quot; rather than &quot;exit&quot; when the<br />    following events occur:<br />      - clicking on menu item<br />      - clicking outside the menu<br />      - pressing escape<br />    When in the hidden mode, a USR1 signal will &quot;un-hide&quot; the menu.</p>
+<p>hide<em>on</em>startup = <strong>boolean</strong> (default 0)</p>
+<p>    If set to 1, jgmenu start in &quot;hidden&quot; mode. This is useful for<br />    starting jgmenu during the boot process and then sending a<br />    <code>killall -SIGUSR1 jgmenu</code> to show the menu.</p>
+<p>csv_cmd = <strong>string</strong> (default <code>jgmenu_run parse-pmenu</code>)</p>
+<p>    defines the command to produce the jgmenu flavoured CSV for<br />    <code>jgmenu_run</code> (when run without argument). Examples include:</p>
+<pre><code>csv_cmd = jgmenu_run parse-ob  
+csv_cmd = cat ~/mymenu.csv  </code></pre>
+<p>tint2_look = <strong>boolean</strong> (default 1)</p>
+<p>    Reads tint2rc and parses config options for colours, dimensions<br />    and alignment. Also reads tint2 button environment variables.<br />    These give more accurate alignment along the length of the panel<br />    than what parsing the tint2 config file can achieve.</p>
+<p>at_pointer = <strong>boolean</strong> (default 0)</p>
+<p>    If enabled, the menu is launched at the pointer position,<br />    ignoring <code>menu_margin_?</code> and <code>menu_?align</code> values.</p>
+<p>multi_window = <strong>boolean</strong> (default 1)</p>
+<p>    If enabled, submenus open in new windows.</p>
+<p>terminal<em>exec = <strong>string</strong> (default x-terminal-emulator)<br />terminal</em>args = <strong>string</strong> (default -e)</p>
+<p>    The values of these two variables are used to build a string to<br />    launch programs requiring a terminal to run.<br />    With the default values, the string would become:</p>
+<p>    x-terminal-emulator -e 'some_command with arguments'</p>
+<p>    terminal_args must finish with '-e' or equivalent (where '-e'<br />    refers to the meaning of '-e' in 'xterm -e'.</p>
+<p>menu<em>margin</em>x = <strong>integer</strong> (default 2)<br />menu<em>margin</em>y = <strong>integer</strong> (default 32)<br />menu<em>width = <strong>integer</strong> (default 200)<br />menu</em>padding<em>top = <strong>integer</strong> (default 5)<br />menu</em>padding<em>right = <strong>integer</strong> (default 5)<br />menu</em>padding<em>bottom = <strong>integer</strong> (default 5)<br />menu</em>padding<em>left = <strong>integer</strong> (default 5)<br />menu</em>radius = <strong>integer</strong> (default 1)<br />menu_border = <strong>integer</strong> (default 0)</p>
+<p>    &quot;margin&quot; refers to space outside an object<br />    &quot;padding&quot; refers to space inside an object (between border and<br />    content)<br />    &quot;radius&quot; refers to the size of rounded corners<br />    &quot;border&quot; refers to the border-thickness</p>
+<p>    The <code>menu_margin_*</code> variables refer to the distance between the<br />    menu (=X11 window) and the edge of the screen.</p>
+<p>menu<em>halign = (left | right) (default left)<br />menu</em>valign = (top | bottom) (default bottom)</p>
+<p>    Horizontal and vertical alignment respectively.</p>
+<p>sub_spacing = <strong>integer</strong> (default 1)</p>
+<p>    Horizontal space between windows. A negative value results in<br />    each submenu window overlapping its parent window.</p>
+<p>sub<em>padding</em>top = <strong>integer</strong> (default -1)<br />sub<em>padding</em>right = <strong>integer</strong> (default -1)<br />sub<em>padding</em>bottom = <strong>integer</strong> (default -1)<br />sub<em>padding</em>left = <strong>integer</strong> (default -1)</p>
+<p>    The same as <code>menu_padding_*</code> but applies to submenu windows<br />    only. If set to a negative value, the <code>menu_padding_*</code><br />    equivalent will be used.</p>
+<p>item<em>margin</em>x = <strong>integer</strong> (default 3)<br />item<em>margin</em>y = <strong>integer</strong> (default 3)<br />item<em>height = <strong>integer</strong> (default 25)<br />item</em>padding<em>x = <strong>integer</strong> (default 4)<br />item</em>radius = <strong>integer</strong> (default 1)<br />item_border = <strong>integer</strong> (default 0)</p>
+<p>    See equivalent <code>menu_</code> variable definitions.</p>
+<p>item_halign = (left | right) (default left)</p>
+<p>    Horizontal alignment of actual menu items. Items are left-aligned<br />    by default. If set to right, the option <code>arrow_string</code> should be<br />    changed too.</p>
+<p>sep_height = <strong>integer</strong> (default 5)</p>
+<p>    height of separator (defined by ^sep())</p>
+<p>font = <strong>string</strong> (unset by default)</p>
+<p>    &quot;font&quot; accepts a string such as &quot;Cantarell 10&quot;<br />    The font description without a specified size unit is<br />    interpreted as &quot;points&quot;. If &quot;px&quot; is added, it will be read as<br />    pixels. Using &quot;points&quot; enables consistency with other<br />    applications.</p>
+<p>font_fallback = <strong>string</strong> (default xtg)</p>
+<p>    The same as 'icon<em>theme</em>fallback' (see below)</p>
+<p>icon_size = <strong>integer</strong> (default 22)</p>
+<p>    If icon_size is set to 0, icons will not be searched for and<br />    loaded.</p>
+<p>icon<em>text</em>spacing = <strong>integer</strong> (default 10)</p>
+<p>    Distance between icon and text.</p>
+<p>icon_theme = <strong>string</strong> (unset by default)</p>
+<p>    If an xsettings-daemon is running, the icon theme will be<br />    obtained from that daemon. Otherwise, the variable above will be<br />    read.</p>
+<p>    The behaviour described above can be over-ruled by defining the<br />    following two:</p>
+<p>icon<em>theme</em>fallback = <strong>string</strong> (default xtg)</p>
+<p>    Specifies the fallback sources of the icon theme in order of<br />    precedence, where the left-most letter designates the source<br />    with the highest precedence. The following are acceptable<br />    characters:</p>
+<p>    x = xsettings<br />    t = tint2 config file<br />    g = gtk3.0 config file</p>
+<p>    'icon_theme' takes priority if set.</p>
+<p>    In order to increase consistency with tint2, xsettings<br />    variables will only be read if the tint2rc variable<br />    launcher<em>icon</em>theme_override is zero.</p>
+<p>arrow_string = <strong>string</strong> (default ▸)</p>
+<p>    The &quot;arrow&quot; indicates that a menu item points a submenu.<br />    Suggested styles include:<br />    → ▶ ➔ ➙ ➛ ➜ ➝ ➞ ➟ ➠ ➡ ➢ ➣ ➤ ➥ ➦ ↦ ⇒ ⇝ ⇢ ⇥ ⇨ ⇾ ➭ ➮ ➯ ➱ ➲ ➺ ➼ ➽ ➾</p>
+<p>arrow_width = <strong>integer</strong> (default 15)</p>
+<p>    Width of area allocated for arrow. Set to 0 to hide arrow.</p>
+<p>color<em>menu</em>bg = <strong>color</strong> (default #000000 70)<br />color<em>menu</em>fg = <strong>color</strong> (default #eeeeee 20)<br />color<em>menu</em>border = <strong>color</strong> (default #eeeeee 8)<br />color<em>norm</em>bg = <strong>color</strong> (default #000000 00)<br />color<em>norm</em>fg = <strong>color</strong> (default #eeeeee 100)<br />color<em>sel</em>bg = <strong>color</strong> (default #ffffff 20)<br />color<em>sel</em>fg = <strong>color</strong> (default #eeeeee 100)<br />color<em>sel</em>border = <strong>color</strong> (default #eeeeee 8)<br />color<em>sep</em>fg = <strong>color</strong> (default #ffffff 20)</p>
+</body>
+</html>
