@@ -1,5 +1,5 @@
 [[Screenshots|screenshots]]
 
-[timeline](./timeline.md)
+[[Timeline|timeline]]
 
-[integration with WMs and panels](./integration.md)
+[[Iintegration with WMs and panels|integration]]
