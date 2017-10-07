@@ -6,4 +6,4 @@
 
   * Man-pages
 
-      - [[JGMENU(1)|jgmenu.1]]
+      - [[JGMENU(1)|jgmenu.1.html]]
