@@ -2,7 +2,7 @@ TIMELINE
 ========
 
 
-| Versioni | Date        | New key feature(s)        | loc .c | loc .py
+| Version  | Date        | New key feature(s)        | LOC C  | LOC python
 | :---     | :---        | :---                      | :---   | :---
 | v0.1     | 26-Jan-2015 | working menu              | 638    | 0
 | v0.2     | 17-May-2016 | transparency              | 1353   | 0
