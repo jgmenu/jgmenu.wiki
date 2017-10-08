@@ -1,9 +1,9 @@
 jgmenu
 ======
 
-  * [About](https://github.com/johanmalm/jgmenu/blob/master/README.md#jgmenu)
+  * [Description and Features](https://github.com/johanmalm/jgmenu/blob/master/README.md#jgmenu)
 
-  * [Install](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.mc)
+  * [Install](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
 
   * [[Screenshots|screenshots]]
 
