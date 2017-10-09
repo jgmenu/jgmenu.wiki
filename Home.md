@@ -1,7 +1,7 @@
 jgmenu
 ======
 
-  * [Description and Features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
+  * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
 
   * [Install](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
 
