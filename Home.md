@@ -9,5 +9,5 @@ jgmenu
 
   * [[Timeline|timeline]]
 
-  * [[Integration with WMs and panels|integration]]
+  * [[Panel integration|Panel-integration]]
 
