@@ -1,12 +1,7 @@
 Look
 ----
 
-In jgmenu, set `tint2_look = 1` (default value) to make jgmenu do the following two things:
-
-  - immitate the look of tint2 in terms of colour, font, margin, padding and position
-  - read tint2 environment variables to aid positioning (via a UNIX socket if jgmenu is already running)
-
-Other config variables in jgmenurc will overrule any tint2 settings, so start with all other lines commented out.
+In jgmenurc, set `tint2_look = 1` (default value) to make jgmenu look like tint2 (i.e. colour, font, margin, padding and position). Other config variables in jgmenurc will overrule any tint2 settings, so start with all other lines commented out.
 
 Button, launcher and execp
 --------------------------
