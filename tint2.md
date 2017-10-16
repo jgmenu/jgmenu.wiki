@@ -57,3 +57,10 @@ Alternatively, add the following to tint2rc:
   - the letter *L* to `panel_items`
   - `launcher_item_app = jgmenu.desktop`
 
+
+Known issues
+------------
+
+On some older versions of tint2 (i.e. v0.11), the full path to the desktop file  
+is required.
+

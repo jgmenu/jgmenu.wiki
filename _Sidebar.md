@@ -4,6 +4,8 @@
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
   * [[Panel integration|Panel-integration]]
+      - [[tint2|tint2]]
+      - [[the .desktop file|desktop-file]]
   * [[WM integration|WM-integration]]
       - [[openbox|openbox]]
       - [[dwm|dwm]]
