@@ -1,6 +1,7 @@
   * [[Home]]
   * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
-  * [Install](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
+  * [Installation](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
+  * [[Configuration|Configuration]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
   * [[Panel integration|Panel-integration]]
