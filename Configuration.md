@@ -13,29 +13,26 @@ Here follow a small number of settings you may wish to review as you get started
 
 | Config variable           | Comment                                          |
 | :---                      | :---                                             |
-| at_pointer                | Set to 1 to launcher menu at mouse pointer       |
+| at_pointer                | Set to 1 to launch menu at mouse pointer         |
 | multi_window              | Set to 0 to open submenus within the same window |
 | icon_size                 | Set to 0 if you do not want icons                |
-| icon_theme                | Use this to overrule jgmenu's guess which is based on xsettings, tint2rc and gtk theme |
+| icon_theme                | Use this to overrule jgmenu's guess which is based on xsettings, tint2rc or gtk theme |
 
 If you do not use tint2, you will need to set the following (unless `at_pointer = 1`):
 
-| menu_margin_x |
-| menu_margin_y |
-| menu_halign   |
-| menu_valign   |
+`menu_margin_x`, `menu_margin_y`, `menu_halign`, `menu_valign`
 
 Read [JGMENU-CONFIG(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu-config.1.md) for all configuration options.
 
 Add menu items
 --------------
 
-Do add some menu items to the default menu, populate these two files:
+To add menu items to the default menu, populate these two files:
 
     ~/.config/jgmenu/prepend.csv
     ~/.config/jgmenu/append.csv
 
-For example, add the following to `~/.config/jgmenu/prepend.csv`
+For example, try adding the following to `~/.config/jgmenu/prepend.csv`
 
     Web Browser,firefox,firefox
     Terminal,xterm,utilities-terminal
