@@ -11,5 +11,6 @@ TIMELINE
 | v0.5     | 21-Feb-2017 | search, long-running mode | 4817   | 250
 | v0.6     | 16-Jul-2017 | tint2 integration, lx     | 6681   | 406
 | v0.7     | 08-Oct-2017 | pipemenus, sub-windows    | 7486   | 406
-| v0.8     | Jan-2018    | widgets                   |        |
+| v0.8     | Jan-2018    | simplify CLI              |        |
+| v0.9     | Mar-2018    | widgets                   |        |
 | v1.0     | summer-2018 |                           |        |
