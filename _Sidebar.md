@@ -6,6 +6,7 @@
   * [[Timeline|Timeline]]
   * [[Panel integration|Panel-integration]]
       - [[tint2|tint2]]
+      - [[polybar|polybar]]
       - [[the .desktop file|desktop-file]]
   * [[WM integration|WM-integration]]
       - [[openbox|openbox]]
