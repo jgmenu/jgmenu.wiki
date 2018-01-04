@@ -1,7 +1,15 @@
 Screenshots
 -----------
 
-[![2017-10-03-210641_1024x600_scrot.md.png](https://cdn.scrot.moe/images/2017/10/03/2017-10-03-210641_1024x600_scrot.md.png)](https://scrot.moe/image/6jweu)
+[![awesome_void_jgmenu.th.png](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.th.png)](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.png)
+
+| OS         | Void Linux                  |
+| :---       | :---                        |
+| WM         | awesome                     |
+
+---
+
+[![2017-10-03-210641_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2017/10/03/2017-10-03-210641_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/10/03/2017-10-03-210641_1024x600_scrot.png)
 
 | OS         | BunsenLabs Linux            |
 | :---       | :---                        |
@@ -9,7 +17,7 @@ Screenshots
 
 ---
 
-[![dwmXS_cut.th.png](https://cdn.scrot.moe/images/2017/10/02/dwmXS_cut.th.png)](https://scrot.moe/image/6MfHy)
+[![dwmXS_cut.th.png](https://cdn.scrot.moe/images/2017/10/02/dwmXS_cut.th.png)](https://cdn.scrot.moe/images/2017/10/02/dwmXS_cut.png)
 
 | OS         | dwmXS                       |
 | :---       | :---                        |
