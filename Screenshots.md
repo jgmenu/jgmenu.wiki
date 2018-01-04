@@ -25,7 +25,7 @@ Screenshots
 
 ---
 
-[![2017-09-28-21-25-22_scrot.md.png](https://cdn.scrot.moe/images/2017/09/28/2017-09-28-21-25-22_scrot.md.png)](https://scrot.moe/image/6Lw7n)
+[![2017-09-28-21-25-22_scrot.md.png](https://cdn.scrot.moe/images/2017/09/28/2017-09-28-21-25-22_scrot.th.png)](https://scrot.moe/image/6Lw7n)
 
 | OS         | BunsenLabs Linux            |
 | :---       | :---                        |
