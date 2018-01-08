@@ -8,3 +8,5 @@ jgmenu
   * [[Timeline|Timeline]]
   * [[Panel integration|Panel-integration]]
   * [[WM integration|WM-integration]]
+
+![](https://cdn.scrot.moe/images/2018/01/08/peek_20180108_papirus.gif)
