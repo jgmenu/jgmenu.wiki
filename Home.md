@@ -7,6 +7,7 @@ jgmenu
   * [[Diagram|Diagram]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
+  * [[Comparison-pmenu-xdg-lx|Comparison-pmenu-xdg-lx]]
   * [[Panel integration|Panel-integration]]
   * [[WM integration|WM-integration]]
 
