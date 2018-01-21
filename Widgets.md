@@ -4,8 +4,8 @@ It's very "alpha" and the API might change at any time. It's a long way
 off being added to the man pages, but this document gives a few pointers  
 to those who want to dabble with it.  
 
-From v0.8, lines beginning with '@' in jgmenu flavoured CSV iles are  
-parses in accordance with the following syntax:  
+From v0.8, lines beginning with '@' in jgmenu flavoured CSV files are  
+parsed in accordance with the following syntax:  
 
     @type,action,x,y,w,h,r,halign,valign,fgcol,bgcol,content  
 
@@ -17,12 +17,12 @@ where "type" could be any of the following
 
 and  
 
-  - action = what to do when clicked (not yet implemented)  
-  - (x, y) = margin  
-  - (w, h) = size  
-  - r = corner radius  
+  - action specifies what to do when clicked (not yet implemented)  
+  - (x, y) specifies margin  
+  - (w, h) specifies size  
+  - r specifies corner radius  
   - fgcol, bgcol use the same syntax as jgmenu (e.g. rrggbb #aa)  
-  - content = icon_path or text  
+  - content specifies icon_path or text  
 
 halign and valign have not yet been implemented.  
 
