@@ -6,6 +6,7 @@
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
   * [[Comparison-pmenu-xdg-lx|Comparison-pmenu-xdg-lx]]
+  * [[Widgets|Widgets]]
   * [[Panel integration|Panel-integration]]
       - [[tint2|tint2]]
       - [[polybar|polybar]]
