@@ -11,5 +11,5 @@ To bind jgmenu to a keyboard shortcut (ctrl-escape in this case), add the follow
 To start jgmenu in the background during the boot process, add the following to `~/.config/openbox/autostart`
 
 ```bash
-(sleep 2s; jgmenu_run start) &
+(sleep 2s; jgmenu --hide-on-startup) &
 ```
