@@ -1,7 +1,7 @@
 The jgmenu config file
 ----------------------
 
-Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/confifg/jgmenurc)) with the command
+Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/config/jgmenurc)) with the command
 
 ```bash
 jgmenu init
