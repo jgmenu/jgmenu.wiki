@@ -17,6 +17,7 @@
       - [[openbox|openbox]]
       - [[dwm|dwm]]
       - [[compton|compton]]
+      - [[super-key|super-key]]
   * [[Man pages|man-pages]]
       - [[jgmenututorial(7)|https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md]]
       - [[jgmenu_run(1)|https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu_run.1.md]]
