@@ -11,6 +11,7 @@
       - [[tint2|tint2]]
       - [[polybar|polybar]]
       - [[unity|Unity]]
+      - [[cairo-dock|cairo-dock]]
   * [[WM integration|WM-integration]]
       - [[openbox|openbox]]
       - [[dwm|dwm]]
