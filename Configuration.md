@@ -21,7 +21,7 @@ Here follow a small number of settings you may wish to review as you get started
 | csv_cmd                      | It is set to pmenu by default. Change to xdg, lx or ob if you prefer (see their individual man pages for more info) |
 
 
-Read [JGMENU(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) for all configuration options.
+Read [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) for all configuration options.
 
 Add menu items
 --------------
