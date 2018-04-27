@@ -3,4 +3,4 @@
 
   * [[polybar|polybar]]
 
-  * [[the .desktop file|desktop-file]]
+  * [[unity|Unity]]
