@@ -6,3 +6,5 @@
   * [[unity|Unity]]
 
   * [[cairo-dock|cairo-dock]]
+
+  * [[plank|plank]]
