@@ -6,3 +6,4 @@ In order to bind jgmenu to the super-key, take the following steps:
   2. Install `xcape` and run the following:  
      `xcape -e 'Super_L=Control_L|Escape'`  
 
+`ksuperkey` is a very similar package and can be used instead of `xcape`
