@@ -13,14 +13,15 @@ TIMELINE
 | v0.7     | 08-Oct-2017 | pipemenus, sub-windows    | 7458   | 408     | 157
 | v0.8     | 08-Jan-2018 | simplify CLI              | 7675   | 416     | 106
 | v0.9     | 21-May-2018 | init                      | 8138   | 563     | 151
-| v1.0     | Aug-2018    | auto-refresh              |        |         |
+| v1.0     | 08-Jun-2018 | auto-refresh              | 8252   | 563     | 150
 
 Post v1.0
 ---------
 
   - HiDPI support
-  - widgets  
+  - widgets
   - ^root()
   - ^filter()
   - align=center
   - icons in pipe-menus
+
