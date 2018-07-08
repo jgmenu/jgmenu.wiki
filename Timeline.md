@@ -14,14 +14,13 @@ TIMELINE
 | v0.8     | 08-Jan-2018 | simplify CLI              | 7675   | 416     | 106
 | v0.9     | 21-May-2018 | init                      | 8138   | 563     | 151
 | v1.0     | 08-Jun-2018 | auto-refresh              | 8252   | 563     | 150
+| v1.1     | 07-Jul-2018 | ^root()                   | 8343   | 567     | 160
 
-Post v1.0
+Post v1.1
 ---------
 
   - HiDPI support
   - widgets
-  - ^root()
   - ^filter()
   - align=center
   - icons in pipe-menus
-
