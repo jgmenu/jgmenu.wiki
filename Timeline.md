@@ -19,8 +19,9 @@ TIMELINE
 Post v1.1
 ---------
 
-  - HiDPI support
-  - widgets
-  - ^filter()
-  - align=center
-  - icons in pipe-menus
+* `menu_heigt`
+* {v,h}align=center
+* widgets
+* ^filter() and regex
+* HiDPI support
+* icons in pipe-menus
