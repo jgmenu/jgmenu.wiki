@@ -1,39 +1,47 @@
-The jgmenu config file
-----------------------
+For a complete definition of jgmenu configuration, see
 
-Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/config/jgmenurc)) with the command
+  - [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) for config options  
 
-```bash
-jgmenu init
-```
+  - [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) a step-by-step guide to build a menu  
 
-By default, jgmenu will guess appearance settings (e.g. colours and positioning) based on the tint2 config file if it exists or just use default settings. You can overrule any of these settings by uncommenting the appropriate variable in jgmenurc.
+This wiki document merely outlines a few steps to get started quickly.  
 
-Here follow a small number of settings you may wish to review as you get started with jgmenu.
+1. Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/config/jgmenurc)) with the command
 
-| Config variable              | Comment                                     |
-| :---                         | :---                                        |
-| at_pointer                   | Set to 1 to launch menu at mouse pointer    |
-| menu_margin_x, menu_margin_y | Unless you use tint2 or set `at_pointer = 1`, you will need to set these to position the menu correctly |
-| menu_halign, menu_valign     | As above                                    |
-| icon_size                    | Set to 0 if you do not want icons           |
-| icon_theme                   | Use this to overrule jgmenu's guess which is based on xsettings, tint2rc or gtk theme |
-| csv_cmd                      | It is set to pmenu by default. Change to xdg, lx or ob if you prefer (see their individual man pages for more info) |
+    jgmenu init
 
+You can also try some templates using, the interactive mode:
 
-Read [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) for all configuration options.
+    jgmenu init -i
 
-Add menu items
---------------
+2. Consider menu positioning
 
-To add menu items to the root menu, populate these two files:
+Depending on your Window Manager and Panel, jgmenu may *guess* a position  
+and alignment. If you are not content with this *guess*, set the  
+following:
 
-    ~/.config/jgmenu/prepend.csv
-    ~/.config/jgmenu/append.csv
+`menu_margin_x`, `menu_margin_y`, `menu_halign`, `menu_valign`
 
-For example, try adding the following to `~/.config/jgmenu/prepend.csv`
+Alternatively, you may wish to set `at_pointer` to launch the menu at  
+the mouse pointer
+
+3. Icons
+
+`icon_size` - set to 0 if you do not want icons
+`icon_theme` - use this to overrule jgmenu's guess
+
+4. Menu data
+
+Leave `csv_cmd` as "pmenu" as you get started. There are more  
+interesting options to tweak.
+
+5. Add menu items
+
+There are a number of ways in which this can be done. For example, try  
+adding the following to `~/.config/jgmenu/prepend.csv`
 
     Web Browser,firefox,firefox
     Terminal,xterm,utilities-terminal
     ^sep()
 
+See [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) for further details
