@@ -15,12 +15,13 @@ TIMELINE
 | v0.9     | 21-May-2018 | init                      | 8138   | 563     | 151
 | v1.0     | 08-Jun-2018 | auto-refresh              | 8252   | 563     | 150
 | v1.1     | 07-Jul-2018 | ^root()                   | 8343   | 567     | 160
+| v1.2     | 23-Aug-2018 | menu height, center align | 8563   | 593     | 161
 
-Post v1.1
----------
+Features which are likely to appear in the next few releases
+------------------------------------------------------------
 
-* `menu_heigt`
-* {v,h}align=center
+* columns
+* i18n
 * widgets
 * ^filter() and regex
 * HiDPI support
