@@ -1,0 +1,29 @@
+A simple tint2 + jgmenu setup
+
+Requirements
+------------
+
+[tint2](https://gitlab.com/o9000/tint2)  
+[jgmenu](https://github.com/johanmalm/jgmenu)  
+[fontawesome](http://fontawesome.io/cheatsheet/)  
+[ACYLS](https://github.com/worron/ACYLS)  
+
+Colours
+-------
+
+background-image #3C3F45  
+tint2-background #2C313C  
+tint2-font #8FA1B3  
+tint2-active_task #6BA4E7  
+
+Installation
+------------
+
+Install tint2, fontawesome and jgmenu from your repo.
+
+Install ACYLS and run it with the colour set to #8FA1B3
+
+    sudo pacman -S python-gobject python-lxml
+    cd ~/.local/share/icons
+    git clone https://github.com/worron/ACYLS.git
+    python3 ACYLS/scripts/run.py
