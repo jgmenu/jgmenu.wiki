@@ -1,3 +1,13 @@
+[![2017-12-16-211922_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.png)
+
+BunsenLabs; openbox; tint2; ACYLS
+
+[README](redeyepike/README.md)
+[jgmenurc](redeyepike/jgmenurc)
+[tint2rc](redeyepike/tint2rc)
+
+---
+
 [![foo](https://i.imgur.com/aKHlZ0Wt.png)](https://i.imgur.com/aKHlZ0W.png)  
 
 ArchLabs Linux; openbox
