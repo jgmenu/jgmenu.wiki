@@ -1,7 +1,7 @@
 [![foo](https://i.imgur.com/CEbWtFjt.png)](https://i.imgur.com/CEbWtFj.png)
 
 jgmenu v1.2.1  
-BunsenLabs; openbox; tint2; ACYLS  
+BunsenLabs; openbox
 [exit menu script](bl-exit2)  
 
 ---
