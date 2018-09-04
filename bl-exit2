@@ -1,4 +1,8 @@
 #!/bin/sh
+#
+# This script launches jgmenu in short-lived mode.
+# It can be run with a parallel with a long-running invocation of jgmenu
+#
 
 config_file=$(mktemp)
 trap "rm -f ${config_file}" EXIT
