@@ -1,4 +1,10 @@
-[![2017-12-16-211922_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.png)
+[![foo](https://i.imgur.com/CEbWtFjt.png)](https://i.imgur.com/CEbWtFj.png)
+
+[exit menu script](bl-exit2)
+
+---
+
+[![2017-12-16-211922_1024x600_scrot.th.png]](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.png)
 
 BunsenLabs; openbox; tint2; ACYLS  
 [README](redeyepike/README)  
