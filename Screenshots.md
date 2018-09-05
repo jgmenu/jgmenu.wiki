@@ -1,3 +1,8 @@
+
+jgmenu was added to the Arch Linux community repo in Feb 2018
+
+---
+
 [![foo](https://i.imgur.com/CEbWtFjt.png)](https://i.imgur.com/CEbWtFj.png)
 
 jgmenu v1.2.1  
@@ -17,19 +22,22 @@ BunsenLabs; openbox; tint2; ACYLS
 
 [![foo](https://i.imgur.com/aKHlZ0Wt.png)](https://i.imgur.com/aKHlZ0W.png)  
 
-ArchLabs Linux; openbox
-
----
-
-[![awesome_void_jgmenu.th.png](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.th.png)](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.png)
-
-Void Linux; awesome
+ArchLabs Linux; openbox  
+jgmenu became ArchLabs Linux's default start menu (and added to the AL repo) in Dec-2017  
 
 ---
 
 [![2017-10-03-210641_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2017/10/03/2017-10-03-210641_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/10/03/2017-10-03-210641_1024x600_scrot.png)
 
-BunsenLabs Linux; dwm
+BunsenLabs Linux; dwm  
+jgmenu was added to BunsenLabs Linux backports repo in Oct 2017  
+
+---
+
+[![awesome_void_jgmenu.th.png](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.th.png)](https://cdn.scrot.moe/images/2018/01/03/awesome_void_jgmenu.png)
+
+Void Linux; awesome  
+jgmenu was added to Void Linux's main repo in Aug 2017  
 
 ---
 
