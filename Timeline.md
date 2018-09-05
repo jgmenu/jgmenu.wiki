@@ -26,3 +26,8 @@ Features which are likely to appear in the next few releases
 * ^filter() and regex
 * HiDPI support
 * icons in pipe-menus
+
+v2.0
+----
+* Set tint2_look=0 by default to increase out-of-box consistency
+* Retire 'xdg' module
