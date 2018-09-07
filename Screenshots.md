@@ -43,7 +43,6 @@ jgmenu was added to Void Linux's main repo in Aug 2017
 
 ---
 
-[![dwmXS_cut.th.png](https://cdn.scrot.moe/images/2017/10/02/dwmXS_cut.th.png)](https://cdn.scrot.moe/images/2017/10/02/dwmXS_cut.png)
 [![2017-09-27-203351_1024x768_scrot.th.png](https://cdn.scrot.moe/images/2017/09/27/2017-09-27-203351_1024x768_scrot.th.png)](https://cdn.scrot.moe/images/2017/09/27/2017-09-27-203351_1024x768_scrot.png)
 
 dwmXS; dwm  
