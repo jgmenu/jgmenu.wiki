@@ -1,3 +1,12 @@
+[![2018-09-15-215839_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.png)
+
+- jgmenu v1.2.1-19-g3ad4  
+- ArchLabs Linux; openbox  
+- [jgmenurc](1809_al/jgmenurc)  
+- [prepend.csv](1809_al/prepend.csv)  
+
+---
+
 [![2018-08-04-231251_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2018/08/05/2018-08-04-231251_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2018/08/05/2018-08-04-231251_1024x600_scrot.png)
 
 jgmenu v1.2.1  
