@@ -1,5 +1,5 @@
-jgmenu
-======
+<h3 align="center"><img src="https://github.com/johanmalm/jgmenu/data/jgmenu.svg" alt="logo" height="150px"></h3>
+<p align="center">A simple X11 menu</p>
 
   * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
   * [Installation](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
