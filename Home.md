@@ -1,4 +1,4 @@
-<h3 align="center"><img src="https://github.com/johanmalm/jgmenu/icons/jgmenu-light.png" alt="logo" height="150px"></h3>
+<h3 align="center"><img src="https://i.imgur.com/l8uaBVi.png" alt="jgmenu" height="128px"><br />jgmenu</h3>
 <p align="center">A simple X11 menu</p>
 
   * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
