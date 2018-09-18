@@ -2,10 +2,8 @@
   * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
   * [Installation](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
   * [[Configuration|Configuration]]
-  * [[Diagram|Diagram]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
-  * [[Comparison-pmenu-xdg-lx|Comparison-pmenu-xdg-lx]]
   * [[Widgets|Widgets]]
   * [[Panel integration|Panel-integration]]
       - [[tint2|tint2]]
