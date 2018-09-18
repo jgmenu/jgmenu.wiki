@@ -1,6 +1,8 @@
 TIMELINE
 ========
 
+Historic releases
+-----------------
 
 | Version  | Date        | New key feature(s)        | C      | python  | shell
 | :---     | :---        | :---                      | :---   | :---    | :---
@@ -16,18 +18,22 @@ TIMELINE
 | v1.0     | 08-Jun-2018 | auto-refresh              | 8252   | 563     | 150
 | v1.1     | 07-Jul-2018 | ^root()                   | 8343   | 567     | 160
 | v1.2     | 23-Aug-2018 | menu height, center align | 8563   | 593     | 161
+| v1.3     | 18-Sep-2018 | columns                   | 8610   | 593     | 148
 
-Features which are likely to appear in the next few releases
-------------------------------------------------------------
+Future features
+---------------
 
-* columns
 * i18n
 * widgets
+* pango markup
 * ^filter() and regex
+* ^rootpipe
 * HiDPI support
 * icons in pipe-menus
+* custom key bindings
 
-v2.0
-----
+Changes at v2.0
+---------------
 * Set tint2_look=0 by default to increase out-of-box consistency
 * Retire 'xdg' module
+
