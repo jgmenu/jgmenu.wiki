@@ -20,20 +20,38 @@ Historic releases
 | v1.2     | 23-Aug-2018 | menu height, center align | 8563   | 593     | 161
 | v1.3     | 18-Sep-2018 | columns                   | 8610   | 593     | 148
 
-Future features
----------------
+New features (0-12 months)
+--------------------------
 
+* ^sep() formatting (issue #36 and johnraff comment [here](https://forums.bunsenlabs.org/viewtopic.php?pid=75212#p75212))
 * i18n
 * widgets
+* Add/Review fields
+
+    1 name  
+    2 command (begin with @ to aviod sh -c '' wrapper and thereby adhere to XDG spec)  
+    3 icon  
+    4 comment  
+    5 working directory (start in $HOME be default)  
+    6 meta data (e.g. categories to enable filter buttons)  
+
 * pango markup
 * ^filter() and regex
 * ^rootpipe
 * HiDPI support
 * icons in pipe-menus
 * custom key bindings
+* scroll bar
+
+New features (12-24 months)
+---------------------------
+
+* Support for adding favourites in real-time (e.g. keyboard shortcut for locking menu-item onto the root menu - or similar)
+* Inline expansion of menus
 
 Changes at v2.0
 ---------------
+
 * Set tint2_look=0 by default to increase out-of-box consistency
 * Retire 'xdg' module
 
