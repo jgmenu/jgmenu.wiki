@@ -1,6 +1,7 @@
+Add link to diagram in jgmenu(1)
+
 merge WM notes
 merge panel notes
-integrate geometric variables into jgmenu(1)
 integrate lx-pmenu comparison into jgmenu(1)
 try man pages on wiki and see if we can link to headings
 write step-by-step to achieve rofi like menu
@@ -11,3 +12,6 @@ jgmenututorial(7):
         - config options for
                 - single window
                 - app launcher
+
+jgmenu(1):
+	- update mark-up descriptions - they're a bit too sparse
