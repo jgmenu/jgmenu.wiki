@@ -1,12 +1,18 @@
-For a complete definition of jgmenu configuration, see
+References:
 
-  - [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) for config options  
+  - [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) - the complete reference document
 
-  - [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) a step-by-step guide to build a menu  
+  - [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) - a step-by-step tutorial on building a menu
 
-This wiki document merely outlines a few steps to get started quickly.  
+This wiki page contains:
 
-1. Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/config/jgmenurc)) with the command
+  - A few suggestions to get started quickly.  
+
+  - Some step-by-step examples.
+
+### Create a config file
+
+Create a jgmenu config file (~/.config/jgmenu/[jgmenurc](https://github.com/johanmalm/jgmenu/blob/master/noncore/config/jgmenurc)) with the command  
 
     jgmenu init
 
@@ -14,34 +20,33 @@ You can also try some templates using, the interactive mode:
 
     jgmenu init -i
 
-2. Consider menu positioning
+### Set menu positioning
 
-Depending on your Window Manager and Panel, jgmenu may *guess* a position  
-and alignment. If you are not content with this *guess*, set the  
-following:
+Depending on your Window Manager and Panel, jgmenu may *guess* a position and alignment. If you are not content with these, try changing the following:
 
-`menu_margin_x`, `menu_margin_y`, `menu_halign`, `menu_valign`
+  - `menu_margin_x`  
+  - `menu_margin_y`  
+  - `menu_halign`  
+  - `menu_valign`
 
 Alternatively, you may wish to set `at_pointer` to launch the menu at  
 the mouse pointer
 
-3. Icons
+### Icons
 
-`icon_size` - set to 0 if you do not want icons
-`icon_theme` - use this to overrule jgmenu's guess
+  - Define `icon_theme` if you wish to overrule the default  
+  - Set `icon_size = 0` if you do not want icons  
 
-4. Menu data
+### Menu data
 
-Leave `csv_cmd` as "pmenu" as you get started. There are more  
-interesting options to tweak.
+Leave `csv_cmd = pmenu` as you get started.
 
-5. Add menu items
+### Add menu items
 
-There are a number of ways in which this can be done. For example, try  
-adding the following to `~/.config/jgmenu/prepend.csv`
+Create `~/.config/jgmenu/prepend.csv` and add the following
 
     Web Browser,firefox,firefox
     Terminal,xterm,utilities-terminal
     ^sep()
 
-See [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) for further details
+See [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) for other methods.
