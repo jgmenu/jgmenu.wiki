@@ -35,8 +35,7 @@ New features (0-12 months)
     5 working directory (start in $HOME be default)  
     6 meta data (e.g. categories to enable filter buttons)  
 
-* pango markup
-* ^filter() and regex
+* ^filter() and AND/OR search
 * ^rootpipe
 * HiDPI support
 * icons in pipe-menus

@@ -1,14 +1,12 @@
+# Configuration
+
 References:
 
   - [jgmenu(1)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md) - the complete reference document
 
   - [jgmenututorial(7)](https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md) - a step-by-step tutorial on building a menu
 
-This wiki page contains:
-
-  - A few suggestions to get started quickly.  
-
-  - Some step-by-step examples.
+This page does not cover anything which is not already covered in the above references. It merely aims to offer a few sign-posts to get started quickly.
 
 ### Create a config file
 
