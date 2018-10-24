@@ -19,11 +19,13 @@ Historic releases
 | v1.1     | 07-Jul-2018 | ^root()                   | 8343   | 567     | 160
 | v1.2     | 23-Aug-2018 | menu height, center align | 8563   | 593     | 161
 | v1.3     | 18-Sep-2018 | columns                   | 8610   | 593     | 148
+| v1.4     | 23-Oct-2018 | ^sep() formatting         | 8693   | 598     | 148
+
+Note: Code line count excludes tests/ and noncore/
 
 New features (0-12 months)
 --------------------------
 
-* ^sep() formatting (issue #36 and johnraff comment [here](https://forums.bunsenlabs.org/viewtopic.php?pid=75212#p75212))
 * i18n
 * widgets
 * Add/Review fields
@@ -51,6 +53,6 @@ New features (12-24 months)
 Changes at v2.0
 ---------------
 
-* Set tint2_look=0 by default to increase out-of-box consistency
+* Set `tint2_look=0` by default to increase out-of-box consistency
 * Retire 'xdg' module
 
