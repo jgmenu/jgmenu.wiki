@@ -1,6 +1,38 @@
 TIMELINE
 ========
 
+New features (0-12 months)
+--------------------------
+
+* Add fields and add `working_dir` to lx output
+
+    4 comment  
+    5 working directory (start in $HOME be default)  
+    6 meta data (e.g. categories to enable filter buttons)  
+    7 startup_notify  
+    8 strict_xdg_exec (no sh -c '' etc)  
+
+* i18n
+* widgets
+* ^filter() and AND/OR search
+* ^rootpipe
+* HiDPI support
+* icons in pipe-menus
+* custom key bindings
+* scroll bar
+
+New features (12-24 months)
+---------------------------
+
+* Support for adding favourites in real-time (e.g. keyboard shortcut for locking menu-item onto the root menu - or similar)
+* Inline expansion of menus
+
+Changes at v2.0
+---------------
+
+* Set `tint2_look=0` by default to increase out-of-box consistency
+* Retire 'xdg' module
+
 Historic releases
 -----------------
 
@@ -20,39 +52,7 @@ Historic releases
 | v1.2     | 23-Aug-2018 | menu height, center align | 8563   | 593     | 161
 | v1.3     | 18-Sep-2018 | columns                   | 8610   | 593     | 148
 | v1.4     | 23-Oct-2018 | ^sep() formatting         | 8693   | 598     | 148
+| v1.5     | 23-Nov-2018 | improve ob module         | 8997   | 598     | 151
 
 Note: Code line count excludes tests/ and noncore/
-
-New features (0-12 months)
---------------------------
-
-* i18n
-* widgets
-* Add/Review fields
-
-    1 name  
-    2 command (begin with @ to aviod sh -c '' wrapper and thereby adhere to XDG spec)  
-    3 icon  
-    4 comment  
-    5 working directory (start in $HOME be default)  
-    6 meta data (e.g. categories to enable filter buttons)  
-
-* ^filter() and AND/OR search
-* ^rootpipe
-* HiDPI support
-* icons in pipe-menus
-* custom key bindings
-* scroll bar
-
-New features (12-24 months)
----------------------------
-
-* Support for adding favourites in real-time (e.g. keyboard shortcut for locking menu-item onto the root menu - or similar)
-* Inline expansion of menus
-
-Changes at v2.0
----------------
-
-* Set `tint2_look=0` by default to increase out-of-box consistency
-* Retire 'xdg' module
 
