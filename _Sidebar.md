@@ -4,6 +4,7 @@
   * [[Configuration|Configuration]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
+  * [[Roadmap|Roadmap]]
   * [[Widgets|Widgets]]
   * [[Panel integration|Panel-integration]]
       - [[tint2|tint2]]

@@ -4,6 +4,7 @@
   * [README](https://github.com/johanmalm/jgmenu/blob/master/README.md)
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
+  * [[Roadmap|Roadmap]]
   * [[Configuration|Configuration]]
   * [[Widgets|Widgets]]
   * [[Panel integration|Panel-integration]]
