@@ -9,7 +9,6 @@ merge panel notes
 integrate lx-pmenu comparison into jgmenu(1)
 try man pages on wiki and see if we can link to headings
 write step-by-step to achieve rofi like menu
-add TODO type items to Timeline.md
 
 jgmenututorial(7):
         - shell wrapper for short lived applications

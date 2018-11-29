@@ -1,39 +1,7 @@
 TIMELINE
 ========
 
-New features (0-12 months)
---------------------------
-
-* Add fields and add `working_dir` to lx output
-
-    4 comment  
-    5 working directory (start in $HOME be default)  
-    6 meta data (e.g. categories to enable filter buttons)  
-    7 startup_notify  
-    8 strict_xdg_exec (no sh -c '' etc)  
-
-* i18n
-* widgets
-* ^filter() and AND/OR search
-* ^rootpipe
-* HiDPI support
-* icons in pipe-menus
-* custom key bindings
-* scroll bar
-
-New features (12-24 months)
----------------------------
-
-* Support for adding favourites in real-time (e.g. keyboard shortcut for locking menu-item onto the root menu - or similar)
-* Inline expansion of menus
-
-Changes at v2.0
----------------
-
-* Set `tint2_look=0` by default to increase out-of-box consistency
-* Retire 'xdg' module
-
-Historic releases
+Historic Releases
 -----------------
 
 | Version  | Date        | New key feature(s)        | C      | python  | shell
@@ -55,4 +23,17 @@ Historic releases
 | v1.5     | 23-Nov-2018 | improve ob module         | 8997   | 598     | 151
 
 Note: Code line count excludes tests/ and noncore/
+
+Historic Milestones
+-------------------
+
+| Date       | Event                                                  |
+| :---       | :---                                                   |
+| Jun-2016   | Added to Arch Linux AUR                                |
+| Aug-2017   | Used in mrneilypops' dwmXS distrolet                   |
+| Aug-2017   | Added to Void Linux's main repo                        |
+| Oct-2017   | Added to BunsenLabs Linux's backports repo             |
+| Dec-2017   | Added to ArchLabs's repo and became default start menu |
+| Deb-2018   | Added to the Arch Linux community                      |
+
 
