@@ -5,10 +5,9 @@ Fixes required for OpenBSD port
 
   - [ ] xsettings.c:231: use snprintf()
 
-  - [ ] replace "tar -T" in init module
-        It's not POSIX
+  - [ ] Replace "tar -T" in init module. It's not POSIX
 
-  - [ ] fix xdg segfault
+  - [x] Fix xdg segfault (commit 38668235)
 
   - [ ] jgmenu-pmenu.py: 437 KeyError for 'Name_markup'
 
