@@ -4,7 +4,7 @@ Roadmap
 New features (0-12 months)
 --------------------------
 
-* Prepare for OpenBSD port [list of issues](TODO-openbsd.md)
+* Prepare for OpenBSD port [list of issues](TODO-openbsd)
 
 * Extend API whilst remaining backward compatible. Add CSV fields:
 
