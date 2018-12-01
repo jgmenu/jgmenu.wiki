@@ -1,0 +1,18 @@
+Fixes required for OpenBSD port
+-------------------------------
+
+  - [ ] util.c:133: use strlcat()
+
+  - [ ] xsettings.c:231: use snprintf()
+
+  - [ ] replace "tar -T" in init module
+        It's not POSIX
+
+  - [ ] fix xdg segfault
+
+  - [ ] jgmenu-pmenu.py: 437 KeyError for 'Name_markup'
+
+  - [ ] Remove ff-bookmarks
+
+  - [ ] If xsettings provide font='' and theme='', we get
+        "fatal: icon theme has to be set before icon_load()"
