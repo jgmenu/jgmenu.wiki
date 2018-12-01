@@ -8,6 +8,7 @@ Fixes required for OpenBSD port
   - [ ] Replace "tar -T" in init module. It's not POSIX
 
   - [x] Fix xdg segfault (commit 38668235)
+        Will retire this module shorly anyway (but still wanted to fix bug)
 
   - [ ] jgmenu-pmenu.py: 437 KeyError for 'Name_markup'
 
