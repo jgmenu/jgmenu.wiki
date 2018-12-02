@@ -1,6 +1,8 @@
 Roadmap
 =======
 
+Ticked items are complete and will be included in the next release.  
+
 New features (0-12 months)
 --------------------------
 
@@ -15,12 +17,34 @@ New features (0-12 months)
 
 * Improve 'lx'
 
-    - [x] Add "working_dir" to output (issue #49)
-    - [ ] Use desktop specific flags
+    - [x] Add "working_dir" to output (issue #49)  
+    - [ ] Use desktop specific flags  
+    - [ ] Add 'comment' to csv_name_format (%c)  
+    - [ ] Triple quote all variables if they contain commas (not just name and exec)  
+    - [ ] Apply csv_name_format to directories too  
+    - [ ] Fix bug: JGMENU_NO_DIRS=1 with append and prepend doesn't work  
+    - [ ] If no menu file or no root dir, write tempfile with <All />  
+          This allows lx to run even if no menu package exists (albeit without directories).
+    - [ ] Read the above temp file if "--no-dir" specified (puts item in alphabetical order without having to do a qsort)  
+    - [ ] Deal with xfce-applications.menu. Currently libmenu-cache can't read it because the root-item has the wrong name.  
+    - [ ] Support JGMENU_SINGLE_WINDOW=1  
+    - [ ] Check that .desktop files are not Unicode in order to avoid segfault (add unit test)  
+    - [ ] Write some unit tests (incl. nested menus)  
+    - [ ] Parse %% correctly in 'Exec=' field (isuse #68)  
+    - [ ] Remove % items ina more sophisticated way  
 
-* [ ] i18n (on-the-fly translation of menu items)
+* i18n (on-the-fly translation of menu items)  
+
+    - [ ] Add i18n config option  
+    - [ ] Add i18n's translate_and_print() to ob module  
 
 * [ ] Add strict xdg compliant execl function (i.e. without "sh -c" wrapper)
+
+* Improve columns implementation  
+
+    - [ ] Support moving left/right between columns  
+    - [ ] Deal with menu_width correctly  
+    - [ ] Deal with menu_height (incl dyamic mode) correctly  
 
 * [ ] widgets
 
