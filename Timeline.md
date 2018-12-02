@@ -1,8 +1,5 @@
-TIMELINE
-========
-
-Historic Releases
------------------
+Releases
+--------
 
 | Version  | Date        | New key feature(s)        | C      | python  | shell
 | :---     | :---        | :---                      | :---   | :---    | :---
@@ -24,8 +21,8 @@ Historic Releases
 
 Note: Code line count excludes tests/ and noncore/
 
-Historic Milestones
--------------------
+Milestones
+----------
 
 | Date       | Event                                                  |
 | :---       | :---                                                   |
@@ -34,6 +31,6 @@ Historic Milestones
 | Aug-2017   | Added to Void Linux's main repo                        |
 | Oct-2017   | Added to BunsenLabs Linux's backports repo             |
 | Dec-2017   | Added to ArchLabs's repo and became default start menu |
-| Deb-2018   | Added to the Arch Linux community                      |
+| Dec-2018   | Added to the Arch Linux community                      |
 
 
