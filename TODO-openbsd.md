@@ -1,7 +1,7 @@
 Fixes required for OpenBSD port
 -------------------------------
 
-  - [ ] util.c:133: use strlcat()
+  - [x] util.c: remove strcat()
 
   - [ ] xsettings.c:231: use snprintf()
 
