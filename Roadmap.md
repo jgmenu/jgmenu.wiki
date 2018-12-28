@@ -10,14 +10,11 @@ New features (0-12 months)
 
 * Extend API whilst remaining backward compatible. Add CSV fields:
 
-    - [x] 4 working directory (start in $HOME be default)  
-    - [ ] 5 meta data (include in search)  
-    - [ ] 6 strict_xdg_exec (no sh -c '' etc)  
+    - [ ] 6 strict_xdg_exec (for no sh -c '' etc)  
     - [ ] 7 startup_notify  
 
 * Improve 'lx'
 
-    - [x] Add "working_dir" to output (issue #49)  
     - [ ] Use desktop specific flags  
     - [ ] Add 'comment' to csv_name_format (%c)  
     - [ ] Triple quote all variables if they contain commas (not just name and exec)  
@@ -36,7 +33,6 @@ New features (0-12 months)
 * i18n (on-the-fly translation of menu items)  
 
     - [ ] Add i18n config option  
-    - [ ] Add i18n's translate_and_print() to ob module  
 
 * [ ] Add strict xdg compliant execl function (i.e. without "sh -c" wrapper)
 
