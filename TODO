@@ -1,5 +1,4 @@
 icon:
-  - set contrasting background to make it visible on any background
   - jgmenu-light.png (wiki) should have transparent background
 
 Add link to diagram in jgmenu(1)

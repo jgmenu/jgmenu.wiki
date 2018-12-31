@@ -10,7 +10,7 @@ Fixes required for OpenBSD port
   - [x] Fix xdg segfault (commit 38668235)
         Will retire this module shorly anyway (but still wanted to fix bug)
 
-  - [ ] jgmenu-pmenu.py: 437 KeyError for 'Name_markup'
+  - [x] jgmenu-pmenu.py: 437 KeyError for 'Name_markup' (commit 3b4ba92)
 
   - [ ] Remove ff-bookmarks
 
