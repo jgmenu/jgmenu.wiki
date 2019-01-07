@@ -3,7 +3,7 @@ Fixes required for OpenBSD port
 
   - [x] util.c: remove strcat()
 
-  - [ ] xsettings.c:231: use snprintf()
+  - [x] xsettings.c:231: use snprintf() (commit 26ea4c2d)
 
   - [ ] Replace "tar -T" in init module. It's not POSIX
 
@@ -14,5 +14,6 @@ Fixes required for OpenBSD port
 
   - [ ] Remove ff-bookmarks
 
-  - [ ] If xsettings provide font='' and theme='', we get
-        "fatal: icon theme has to be set before icon_load()"
+  - [x] If xsettings is running but does not contain Gtk/FontName or
+        Net/IconThemeName, we get "fatal: icon theme has to be set before
+        icon_load()" (commit 38e4e11a)
