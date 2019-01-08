@@ -1,16 +1,26 @@
 <h3 align="center"><img src="https://i.imgur.com/l8uaBVi.png" alt="jgmenu" height="64px"><br />jgmenu</h3>
 <p align="center">A simple X11 menu</p>
 
-  * [README](https://github.com/johanmalm/jgmenu/blob/master/README.md)  
-  * [[Screenshots|Screenshots]]  
-  * [[Timeline|Timeline]]  
-  * [[Roadmap|Roadmap]]  
-  * [[Widgets|Widgets]]  
-  * [[Panel integration|Panel-integration]]  
-  * [[WM integration|WM-integration]]  
-  * [[Integrate with obmenu|Obmenu-generator]]  
+<h3 align="center">[<a
+href="https://github.com/johanmalm/jgmenu/blob/master/README.md">README</a>] [<a
+href="Screenshots">Screenshots</a>] [<a
+href="Timeline">Timeline</a>] [<a
+href="Roadmap">Roadmap</a>] [<a
+href="Widgets">Widgets</a>]</h3>
 
-<h3>Configuration</h3>  
+<p align="center">Integration</p>
+<h3 align="center">[<a
+href="Panel-integration">Panel</a>] [<a
+href="WM-integration">Window Manager</a>] [<a
+href="Obmenu-generator">obmenu</a>]</h3>
 
-  * [[Configuration|Configuration]]  
-  * [[Example 01|ex01]]  
+<p align="center">Configuration</p>
+<h3 align="center">[<a
+href="Configuration">Overview</a>] [<a
+href="https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md#diagrams">Diagram of variables</a>]</h3>
+
+<p align="center">Step-by-step examples</p>
+<h3 align="center">[<a
+href="ex01">centered with columns</a>]</h3>
+
+
