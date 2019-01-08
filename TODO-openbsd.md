@@ -1,16 +1,16 @@
 Fixes required for OpenBSD port
 -------------------------------
 
-  - [x] util.c: remove strcat()
+  - [x] util.c: remove strcat() (commit 38e4e11a)
 
   - [x] xsettings.c:231: use snprintf() (commit 26ea4c2d)
 
-  - [ ] Replace "tar -T" in init module. It's not POSIX
+  - [x] Replace "tar -T" in init module. It's not POSIX (commit 4ad9fcff)
 
   - [x] Fix xdg segfault (commit 38668235)
         Will retire this module shorly anyway (but still wanted to fix bug)
 
-  - [x] jgmenu-pmenu.py: 437 KeyError for 'Name_markup' (commit 3b4ba92)
+  - [x] jgmenu-pmenu.py: 437 KeyError for `Name_markup` (commit 3b4ba92)
 
   - [ ] Remove ff-bookmarks
 
