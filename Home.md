@@ -2,25 +2,25 @@
 <p align="center">A simple X11 menu</p>
 
 <h3 align="center">Project</h3>
-<p align="center">[<a
+<h3 align="center">[<a
 href="https://github.com/johanmalm/jgmenu/blob/master/README.md">README</a>] [<a
 href="Screenshots">Screenshots</a>] [<a
 href="Timeline">Timeline</a>] [<a
 href="Roadmap">Roadmap</a>] [<a
-href="Widgets">Widgets</a>]</p>
+href="Widgets">Widgets</a>]</h3>
 
-<p align="center">Integration</p>
+<h3 align="center">Integration</h3>
 <h3 align="center">[<a
 href="Panel-integration">Panel</a>] [<a
 href="WM-integration">Window Manager</a>] [<a
 href="Obmenu-generator">obmenu</a>]</h3>
 
-<p align="center">Configuration</p>
+<h3 align="center">Configuration</h3>
 <h3 align="center">[<a
 href="Configuration">Overview</a>] [<a
 href="https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md#diagrams">Diagram of variables</a>]</h3>
 
-<p align="center">Step-by-step examples</p>
+<h3 align="center">Step-by-step examples</h3>
 <h3 align="center">[<a
 href="ex01">centered with columns</a>]</h3>
 
