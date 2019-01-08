@@ -1,12 +1,13 @@
 <h3 align="center"><img src="https://i.imgur.com/l8uaBVi.png" alt="jgmenu" height="64px"><br />jgmenu</h3>
 <p align="center">A simple X11 menu</p>
 
-<h3 align="center">[<a
+<h3 align="center">Project</h3>
+<p align="center">[<a
 href="https://github.com/johanmalm/jgmenu/blob/master/README.md">README</a>] [<a
 href="Screenshots">Screenshots</a>] [<a
 href="Timeline">Timeline</a>] [<a
 href="Roadmap">Roadmap</a>] [<a
-href="Widgets">Widgets</a>]</h3>
+href="Widgets">Widgets</a>]</p>
 
 <p align="center">Integration</p>
 <h3 align="center">[<a
