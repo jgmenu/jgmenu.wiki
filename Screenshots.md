@@ -1,6 +1,6 @@
 [![2018-09-15-215839_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.png)
 
-- jgmenu v1.2.1-19-g3ad4  
+- jgmenu v1.3
 - ArchLabs Linux; openbox  
 - [jgmenurc](1809_al/jgmenurc)  
 - [prepend.csv](1809_al/prepend.csv)  
@@ -11,6 +11,10 @@
 
 - jgmenu v1.2.1  
 - Arch Linux; openbox; tint2  
+- [jgmenurc](1808_neon/jgmenurc)  
+- [prepend.csv](1808_neon/prepend.csv)  
+- [append.csv](1808_neon/append.csv)  
+- [tint2rc](1808_neon/tint2rc)  
 
 ---
 
