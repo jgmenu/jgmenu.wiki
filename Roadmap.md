@@ -53,8 +53,6 @@ New features (0-12 months)
 Changes at v2.0
 ---------------
 
-* [ ] Set `tint2_look=0` by default to increase out-of-box consistency
-
 * [ ] Retire 'xdg' module
 
 * [ ] Do not install 'ff-bookmarks' - just leave it in noncore/ for reference or manual install (too time-consuming to maintain across OSs)

@@ -1,7 +1,4 @@
   * [[Home]]
-  * [Description and key features](https://github.com/johanmalm/jgmenu/blob/master/README.md#description-and-key-features)
-  * [Installation](https://github.com/johanmalm/jgmenu/blob/master/INSTALL.md)
-  * [[Configuration|Configuration]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
   * [[Roadmap|Roadmap]]
@@ -17,6 +14,7 @@
       - [[dwm|dwm]]
       - [[compton|compton]]
       - [[super-key|super-key]]
+  * [[Configuration|Configuration]]
   * [[Man pages|man-pages]]
       - [[jgmenututorial(7)|https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenututorial.7.md]]
       - [[jgmenu_run(1)|https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu_run.1.md]]
