@@ -18,10 +18,10 @@ href="Obmenu-generator">obmenu</a>]</h3>
 <h3 align="center">Configuration</h3>
 <h3 align="center">[<a
 href="Configuration">Overview</a>] [<a
-href="https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md#diagrams">Diagram of variables</a>]</h3>
+href="https://github.com/johanmalm/jgmenu/blob/master/docs/manual/jgmenu.1.md#diagrams">Diagram&nbsp;of&nbsp;variables</a>]</h3>
 
 <h3 align="center">Step-by-step examples</h3>
 <h3 align="center">[<a
-href="ex01">centered with columns</a>]</h3>
+href="ex01">centered&nbsp;with&nbsp;columns</a>]</h3>
 
 
