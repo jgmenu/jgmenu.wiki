@@ -22,7 +22,7 @@
 
 - jgmenu v1.2.1  
 - BunsenLabs; openbox  
-- [exit menu script](bl-exit2)  
+- [exit menu script](1809_bl_exit2/bl-exit2.txt)  
 
 ---
 
