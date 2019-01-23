@@ -3,18 +3,27 @@ Roadmap
 
 Ticked items are complete and will be included in the next release.  
 
+Changes at v2.0
+---------------
+
+* [x] Retire 'xdg' module
+
+* [x] Do not install 'ff-bookmarks' and 'places' - just leave it in noncore/ for reference or manual install (too time-consuming to maintain across OSs)
+
 New features (0-12 months)
 --------------------------
 
-* Prepare for OpenBSD port [list of issues](TODO-openbsd)
+* [x] Prepare for OpenBSD port [list of issues](TODO-openbsd)
 
-* Extend API whilst remaining backward compatible. Add CSV fields:
+* [x] Add i18n config option for the openbox module
 
-    - [ ] 6 strict_xdg_exec (for no sh -c '' etc)  
-    - [ ] 7 startup_notify  
+* [x] ^filter() and OR search
+
+* [ ] widgets
 
 * Improve 'lx'
 
+    - [x] Output categories as metadata
     - [ ] Use desktop specific flags  
     - [ ] Add 'comment' to csv_name_format (%c)  
     - [ ] Triple quote all variables if they contain commas (not just name and exec)  
@@ -30,11 +39,12 @@ New features (0-12 months)
     - [ ] Parse %% correctly in 'Exec=' field (isuse #68)  
     - [ ] Remove % items ina more sophisticated way  
 
-* i18n (on-the-fly translation of menu items)  
-
-    - [ ] Add i18n config option  
-
 * [ ] Add strict xdg compliant execl function (i.e. without "sh -c" wrapper)
+
+* Extend API whilst remaining backward compatible. Add CSV fields:
+
+    - [ ] 6 strict_xdg_exec (for no sh -c '' etc)  
+    - [ ] 7 startup_notify  
 
 * Improve columns implementation  
 
@@ -42,20 +52,9 @@ New features (0-12 months)
     - [ ] Deal with menu_width correctly  
     - [ ] Deal with menu_height (incl dyamic mode) correctly  
 
-* [ ] widgets
-
-* [ ] ^filter() and AND/OR search
-
 * [ ] ^rootpipe
 
 * [ ] HiDPI support (issue #37)
-
-Changes at v2.0
----------------
-
-* [ ] Retire 'xdg' module
-
-* [ ] Do not install 'ff-bookmarks' - just leave it in noncore/ for reference or manual install (too time-consuming to maintain across OSs)
 
 New features (12-24 months)
 ---------------------------
