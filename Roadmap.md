@@ -21,6 +21,11 @@ New features (0-12 months)
 
 * [ ] widgets
 
+    - [ ] Add tab support for moving betweeen widgets and applications
+          (e.g. widgets_kb_grabbed())
+    - [ ] Parse align field
+    - [ ] Strip space from widget action
+
 * Improve 'lx'
 
     - [x] Output categories as metadata
@@ -51,6 +56,8 @@ New features (0-12 months)
     - [ ] Support moving left/right between columns  
     - [ ] Deal with menu_width correctly  
     - [ ] Deal with menu_height (incl dyamic mode) correctly  
+
+* [ ] Add better timer support
 
 * [ ] ^rootpipe
 
