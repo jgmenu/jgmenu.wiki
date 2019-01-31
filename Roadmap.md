@@ -1,12 +1,9 @@
-Roadmap
-=======
-
 Ticked items are complete and will be included in the next release.  
 
 New features (0-12 months)
 --------------------------
 
-* [ ] widgets
+* widgets
 
     - [ ] Add tab support for moving betweeen widgets and applications  
           (e.g. widgets_kb_grabbed())  

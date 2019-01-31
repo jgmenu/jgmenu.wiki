@@ -1,11 +1,8 @@
-Widgets is a new feature.  
+Widgets is a new feature.  The API is closing to freezing, but might still change.
 
-It's very "alpha" and the API might change at any time. It's a long way  
-off being added to the man pages, but this document gives a few pointers  
-to those who want to dabble with it.  
+Until it's officially added to the jgmenu(1) man page, this document gives a few pointers to those who want to dabble with it.  
 
-From v0.8, lines beginning with '@' in jgmenu flavoured CSV files are  
-parsed in accordance with the following syntax:  
+From v0.8, lines beginning with '@' in jgmenu flavoured CSV files are parsed in accordance with the following syntax:  
 
     @type,action,x,y,w,h,r,halign,valign,fgcol,bgcol,content  
 
