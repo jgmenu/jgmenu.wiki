@@ -1,3 +1,10 @@
+[![2019-01-31-212814_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2019/01/31/2019-01-31-212814_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2019/01/31/2019-01-31-212814_1024x600_scrot.png)
+
+- jgmenu v2.0
+
+    jgmenu_run greeneye --config >$HOME/.config/jgmenu/jgmenurc
+    jgmenu_run greeneye --widgets >$HOME/.config/jgmenu/prepend.csv
+
 [![2018-09-15-215839_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.png)
 
 - jgmenu v1.3
