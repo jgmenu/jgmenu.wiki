@@ -3,32 +3,18 @@ Roadmap
 
 Ticked items are complete and will be included in the next release.  
 
-Changes at v2.0
----------------
-
-* [x] Retire 'xdg' module
-
-* [x] Do not install 'ff-bookmarks' and 'places' - just leave it in noncore/ for reference or manual install (too time-consuming to maintain across OSs)
-
 New features (0-12 months)
 --------------------------
 
-* [x] Prepare for OpenBSD port [list of issues](TODO-openbsd)
-
-* [x] Add i18n config option for the openbox module
-
-* [x] ^filter() and OR search
-
 * [ ] widgets
 
-    - [ ] Add tab support for moving betweeen widgets and applications
-          (e.g. widgets_kb_grabbed())
-    - [ ] Parse align field
-    - [ ] Strip space from widget action
+    - [ ] Add tab support for moving betweeen widgets and applications  
+          (e.g. widgets_kb_grabbed())  
+    - [ ] Parse align field  
+    - [ ] Strip space from widget action  
 
-* Improve 'lx'
+* Improve 'lx' module
 
-    - [x] Output categories as metadata
     - [ ] Use desktop specific flags  
     - [ ] Add 'comment' to csv_name_format (%c)  
     - [ ] Triple quote all variables if they contain commas (not just name and exec)  

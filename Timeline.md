@@ -19,6 +19,7 @@ Releases
 | v1.4     | 23-Oct-2018 | ^sep() formatting         | 8693   | 598     | 148
 | v1.5     | 23-Nov-2018 | improve ob module         | 8997   | 598     | 151
 | v1.6     | 28-Dec-2018 | i18n                      | 9136   | 600     | 151
+| v2.0     | 31-Jan-2019 | ^filter()                 | 9307   | 600     | 150
 
 Note: Code line count excludes tests/ and noncore/
 
@@ -32,6 +33,6 @@ Milestones
 | Aug-2017   | Added to Void Linux's main repo                        |
 | Oct-2017   | Added to BunsenLabs Linux's backports repo             |
 | Dec-2017   | Added to ArchLabs's repo and became default start menu |
-| Dec-2018   | Added to the Arch Linux community repo                 |
+| Dec-2017   | Added to the Arch Linux community repo                 |
 
 

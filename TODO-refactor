@@ -2,8 +2,16 @@ tests/:
   - enable running `make test` even if libmenu-cache library does not exist
   - write test for pmenu and lx (incl unicode .desktop files)
   - automate sbuf tests
+  - write unit-test for pmenu to prove recent markup bug
+  - write unit test for ob's --tag=
 
 Simplify geometry.c by enabling access to config.h variables
+
+geometry.c:
+  - reivew the below function to see where menu_width is set
+    "geo_get_menu_width_from_itemarea_width()"
+
+In widgets.c, use struct area instead of x,y,w,h
 
 Refactor icon.c
 	- merge struct icon and icon_path
