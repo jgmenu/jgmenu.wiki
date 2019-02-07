@@ -38,9 +38,9 @@ jgmenu_run greeneye --widgets >$HOME/.config/jgmenu/prepend.csv
 [![2017-12-16-211922_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2017/12/16/2017-12-16-211922_1024x600_scrot.png)
 
 - BunsenLabs; openbox; tint2; ACYLS  
-- [README](redeyepike/README)  
-- [jgmenurc](redeyepike/jgmenurc)  
-- [tint2rc](redeyepike/tint2rc)  
+- [README](1809_redeyepike/README)  
+- [jgmenurc](1809_redeyepike/jgmenurc)  
+- [tint2rc](1809_redeyepike/tint2rc)  
 
 ---
 
