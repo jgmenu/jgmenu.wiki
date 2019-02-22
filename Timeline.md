@@ -3,6 +3,7 @@ Releases
 
 | Version  | Date        | New key feature(s)        | C      | python  | shell
 | :---     | :---        | :---                      | :---   | :---    | :---
+| v2.1     | 22-Feb-2019 | edge_snap                 | 8472   | 611     | 666
 | v2.0     | 31-Jan-2019 | ^filter()                 | 9307   | 600     | 150
 | v1.6     | 28-Dec-2018 | i18n                      | 9136   | 600     | 151
 | v1.5     | 23-Nov-2018 | improve ob module         | 8997   | 598     | 151
