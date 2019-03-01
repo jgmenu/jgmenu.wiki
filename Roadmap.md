@@ -27,6 +27,8 @@ New features (0-12 months)
     - [ ] Parse %% correctly in 'Exec=' field (isuse #68)  
     - [ ] Remove % items ina more sophisticated way  
 
+* [ ] Add dmenu-style support
+
 * [ ] Add strict xdg compliant execl function (i.e. without "sh -c" wrapper)
 
 * Extend API whilst remaining backward compatible. Add CSV fields:
