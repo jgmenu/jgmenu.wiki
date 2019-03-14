@@ -3,3 +3,15 @@
   * [[compton|compton]]
   * [[super-key|super-key]]
 
+## i3
+
+In i3 it would probably seem most natural to bind a key-combination to jgmenu.
+
+i3 provides no way to access the root window, a right-click can be bound
+on the status bar like this.
+
+    bar {
+            bindsym button3 exec --no-startup-id jgmenu --at-pointer
+    }
+
+
