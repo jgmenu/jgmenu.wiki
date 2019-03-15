@@ -3,6 +3,7 @@ Releases
 
 | Version  | Date        | New key feature(s)        | C      | python  | shell
 | :---     | :---        | :---                      | :---   | :---    | :---
+| v2.2     | 13-Mar-2019 | openbox theme             | 8788   | 611     | 677
 | v2.1     | 22-Feb-2019 | edge_snap                 | 8472   | 611     | 666
 | v2.0     | 31-Jan-2019 | ^filter()                 | 9307   | 600     | 150
 | v1.6     | 28-Dec-2018 | i18n                      | 9136   | 600     | 151
@@ -20,7 +21,7 @@ Releases
 | v0.4     | 03-Oct-2016 | pmenu, xsettings          | 2882   | 159     | 33
 | v0.3     | 20-Jul-2016 | icons                     | 1978   | 0       | 13
 | v0.2     | 17-May-2016 | transparency              | 1336   | 0       | 13
-| v0.1     | 26-Jan-2015 | working menu              | 638    | 0       |
+| v0.1     | 26-Jan-2015 | working menu              | 638    | 0       | 0
 
 Note: Code line count excludes tests/ and noncore/
 
@@ -35,5 +36,4 @@ Milestones
 | Aug-2017   | Added to Void Linux's main repo                        |
 | Aug-2017   | Used in mrneilypops' dwmXS distrolet                   |
 | Jun-2016   | Added to Arch Linux AUR                                |
-
 
