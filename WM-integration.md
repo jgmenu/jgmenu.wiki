@@ -11,7 +11,7 @@ i3 provides no way to access the root window, a right-click can be bound
 on the status bar like this.
 
     bar {
-            bindsym button3 exec --no-startup-id jgmenu --at-pointer
+            bindsym button3 exec --no-startup-id jgmenu_run
     }
 
 
