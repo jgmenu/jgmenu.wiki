@@ -19,6 +19,7 @@ and
   - (w, h) specifies size  
   - r specifies corner radius  
   - fgcol, bgcol use the same syntax as jgmenu (e.g. rrggbb #aa)  
+    fgcol additionally accepts 'auto' to use the jgmenurc's color_norm_fg
   - content specifies icon_path or text  
 
 halign and valign have not yet been implemented.  
