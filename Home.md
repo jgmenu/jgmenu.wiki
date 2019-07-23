@@ -6,7 +6,7 @@
 href="https://github.com/johanmalm/jgmenu/blob/master/README.md">README</a>] [<a
 href="Screenshots">Screenshots</a>] [<a
 href="Timeline">Timeline</a>] [<a
-href="Roadmap">Roadmap</a>] [<a
+href="https://github.com/jgmenu/roadmap.html">Roadmap</a>] [<a
 href="Widgets">Widgets</a>]</h3>
 
 <h3 align="center">Integration</h3>
