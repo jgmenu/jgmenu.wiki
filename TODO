@@ -1,12 +1,5 @@
-icon:
-  - jgmenu-light.png (wiki) should have transparent background
-
 Add link to diagram in jgmenu(1)
-
-merge WM notes
-merge panel notes
 integrate lx-pmenu comparison into jgmenu(1)
-try man pages on wiki and see if we can link to headings
 write step-by-step to achieve rofi like menu
 
 jgmenututorial(7):
@@ -16,4 +9,4 @@ jgmenututorial(7):
                 - app launcher
 
 jgmenu(1):
-	- update mark-up descriptions - they're a bit too sparse
+	- Expand mark-up descriptions - they're a bit too sparse
