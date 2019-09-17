@@ -11,8 +11,6 @@ href="Widgets">Widgets</a>]</h3>
 
 <h3 align="center">Integration</h3>
 <h3 align="center">[<a
-href="Panel-integration">Panel</a>] [<a
-href="WM-integration">Window Manager</a>] [<a
 href="Obmenu-generator">obmenu</a>]</h3>
 
 <h3 align="center">Configuration</h3>
