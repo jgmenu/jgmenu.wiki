@@ -1,7 +1,6 @@
   * [[Home]]
   * [[Screenshots|Screenshots]]
   * [[Timeline|Timeline]]
-  * [[Roadmap|Roadmap]]
   * [[Widgets|Widgets]]
   * [[super-key|super-key]]
   * [[Configuration|Configuration]]
