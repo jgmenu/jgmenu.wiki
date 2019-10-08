@@ -2,16 +2,15 @@
 
 - jgmenu v2.1
 
-```
-jgmenu init --theme=greeneye
-```
+    jgmenu init --theme=greeneye
 
 [![2018-09-15-215839_1024x600_scrot.th.png](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.th.png)](https://cdn.scrot.moe/images/2018/09/15/2018-09-15-215839_1024x600_scrot.png)
 
 - jgmenu v1.3
-- ArchLabs Linux; openbox  
-- [jgmenurc](1809_al/jgmenurc)  
-- [prepend.csv](1809_al/prepend.csv)  
+- ArchLabs Linux; openbox
+
+    jgmenu init --theme=col2
+
 
 ---
 
