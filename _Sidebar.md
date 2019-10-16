@@ -1,6 +1,0 @@
-  * [[Home]]
-  * [[Screenshots|Screenshots]]
-  * [[Timeline|Timeline]]
-  * [[Widgets|Widgets]]
-  * [[super-key|super-key]]
-  * [[Configuration|Configuration]]
