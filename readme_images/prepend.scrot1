@@ -1,4 +1,0 @@
-# Search box
-@rect,,30,15,840,45,3,left,top,#999078 30,#000000 0,
-@search,,40,25,454,25,3,left,top,#999078 100,#222222 3,Type to search...
-
