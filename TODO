@@ -1,7 +1,5 @@
-Tidy up gradient implementation
 Create jgmenu-hide-app(1)
 Create jgmenuintegration(7)
-Fix badness bug: both BUG_ON() in run() and ui_win_activate() fail sometimes
 hooks: Use xdgdirs.c list
 Write jgmenu-gtktheme(1) - point out that it reads gtk2/3
 Add mate-panel applet
